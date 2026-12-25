@@ -1,0 +1,9 @@
+filename:       /home/pratik/Desktop/LSP_Application_/Device_Drivers/module_4/hello.ko
+description:    It is Marvellous infosystem driver
+author:         Pratik Dhananjay Dhayagude
+license:        GPL
+srcversion:     8EA97E33EFD75DDF234E206
+depends:        
+name:           hello
+retpoline:      Y
+vermagic:       6.14.0-36-generic SMP preempt mod_unload modversions 
